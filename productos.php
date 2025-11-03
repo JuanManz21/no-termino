@@ -65,7 +65,7 @@ $categorias = $categorias_header; // Use categories from header
                 <?php foreach ($productos as $p): ?>
                 <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow flex flex-col">
                     <a href="productos.php?id=<?php echo $p['id_producto']; ?>">
-                        <img src="public/<?php echo htmlspecialchars($p['imagen_url']); ?>"
+                        <img src="<?php echo htmlspecialchars($p['imagen_url']); ?>"
                              alt="<?php echo htmlspecialchars($p['nombre']); ?>"
                              class="w-full h-64 object-cover">
                     </a>

@@ -100,9 +100,9 @@ INSERT INTO categorias_emocionales (nombre, descripcion, color_hex, icono) VALUE
 
 -- Insert sample products
 INSERT INTO productos (nombre, descripcion, precio, id_categoria_emocional, mensaje_emocional, imagen_url) VALUES
-('Torta de Celebración Dorada', 'Deliciosa torta con capas de vainilla y crema de mantequilla, decorada con detalles dorados', 45.00, 1, 'Cada momento especial merece ser celebrado con dulzura y alegría', '/images/torta-celebracion.jpg'),
-('Cupcakes de Consuelo', 'Suaves cupcakes de chocolate con cobertura de crema y un toque de canela reconfortante', 25.00, 2, 'En los momentos difíciles, un pequeño dulce puede traer gran consuelo al corazón', '/images/cupcakes-consuelo.jpg'),
-('Brownies Energizantes', 'Brownies con nueces y chocolate amargo, perfectos para darte la energía que necesitas', 30.00, 3, 'Cada bocado te recuerda que tienes la fuerza para lograr todo lo que te propongas', '/images/brownies-energia.jpg');
+('Torta de Celebración Dorada', 'Deliciosa torta con capas de vainilla y crema de mantequilla, decorada con detalles dorados', 45.00, 1, 'Cada momento especial merece ser celebrado con dulzura y alegría', 'public/golden-celebration-cake-with-vanilla-layers.jpg'),
+('Cupcakes de Consuelo', 'Suaves cupcakes de chocolate con cobertura de crema y un toque de canela reconfortante', 25.00, 2, 'En los momentos difíciles, un pequeño dulce puede traer gran consuelo al corazón', 'public/comforting-chocolate-cupcakes-with-cream-frosting.jpg'),
+('Brownies Energizantes', 'Brownies con nueces y chocolate amargo, perfectos para darte la energía que necesitas', 30.00, 3, 'Cada bocado te recuerda que tienes la fuerza para lograr todo lo que te propongas', 'public/energizing-brownies-with-nuts-and-dark-chocolate.jpg');
 
 -- Insert sample personalized messages
 INSERT INTO mensajes_personalizados (id_categoria_emocional, titulo, contenido, ocasion) VALUES
